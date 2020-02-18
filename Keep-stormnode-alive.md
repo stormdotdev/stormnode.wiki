@@ -13,7 +13,9 @@ It is often inconvenient to need to write rc.d scripts for every single process 
 ## Install supervisor
 Supervisor can be installed with PIP (Python Package Installer):
 
-`pip install supervisor`
+```console
+pip install supervisor
+```
 
 Depending on the permissions of your system’s Python, you might need to be the root user to install Supervisor successfully using pip.
 
