@@ -1,4 +1,4 @@
-# Keep stormnode alive
+
 There are several methods for making a storm node always running.
 The most common is to run it as a service, although it is the standard way we recommend using supervisor.
 
@@ -33,6 +33,9 @@ stderr_logfile=/var/log/stormnode.err.log
 stdout_logfile=/var/log/stormnode.out.log
 user=linuxuser
 ```
+
+
+edit the configuration file by changing the installation path and username with your settings
 
 
 Start stormnode with supervisor
