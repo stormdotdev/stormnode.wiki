@@ -46,3 +46,6 @@ create a stormnode.json file composed like this:
     "allow_remote_update": 1
 }
 ```
+
+## Run
+> node stormnode -v
